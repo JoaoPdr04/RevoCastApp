@@ -21,6 +21,9 @@ namespace RevoCastApp.Repository.Mapping
             builder.HasMany(x => x.EquipeEpisodios)
                  .WithOne(x => x.episodio)
                  .OnDelete(DeleteBehavior.Cascade);
+            builder.HasMany(x => x.Participacoes)
+                 .WithOne(x => x.episodio)
+                 .OnDelete(DeleteBehavior.Cascade);
         }
     }
 }

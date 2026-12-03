@@ -9,7 +9,6 @@ namespace RevoCastApp.Repository.Context
         {
         }
 
-        // Cada DbSet vira uma tabela no PostgreSQL
         public DbSet<Membro> Membros { get; set; }
         public DbSet<Episodio> Episodios { get; set; }
         public DbSet<EquipeEpisodio> EquipeEpisodios { get; set; }
@@ -24,7 +23,6 @@ namespace RevoCastApp.Repository.Context
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
-            // Aplica automaticamente todas as classes da pasta Mapping que implementam IEntityTypeConfiguration
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(MyDBContext).Assembly);
         }
 
@@ -32,7 +30,6 @@ namespace RevoCastApp.Repository.Context
         {
             if (!optionsBuilder.IsConfigured)
             {
-                // Aqui vai o endereço do seu PostgreSQL local
                 optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=RevoCastDB;Username=postgres;Password=ifsp");
             }
         }

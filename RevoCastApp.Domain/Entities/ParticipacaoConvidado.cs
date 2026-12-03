@@ -10,7 +10,5 @@ namespace RevoCastApp.Domain.Entities
         public Episodio episodio { get; set; }
         public Convidado convidado { get; set; }
         public string status { get; set; }
-        public bool confirmado { get; set; }
-        public string tema_abordado { get; set; }
     }
 }

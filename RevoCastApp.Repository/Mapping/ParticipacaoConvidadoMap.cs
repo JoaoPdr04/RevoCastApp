@@ -12,9 +12,7 @@ namespace RevoCastApp.Repository.Mapping
             builder.ToTable("ParticipacaoDoConvidado");
             builder.HasKey(pc => pc.Id);
 
-            builder.Property(pc => pc.confirmado).IsRequired();
             builder.Property(pc => pc.status).IsRequired();
-            builder.Property(pc => pc.tema_abordado).IsRequired().HasMaxLength(100);
 
             builder.HasOne(pc => pc.episodio)
                    .WithMany()

@@ -253,9 +253,6 @@ namespace RevoCastApp.Repository.Migrations
                     b.Property<int?>("EpisodioId")
                         .HasColumnType("integer");
 
-                    b.Property<bool>("confirmado")
-                        .HasColumnType("boolean");
-
                     b.Property<int>("convidadoId")
                         .HasColumnType("integer");
 
@@ -265,11 +262,6 @@ namespace RevoCastApp.Repository.Migrations
                     b.Property<string>("status")
                         .IsRequired()
                         .HasColumnType("text");
-
-                    b.Property<string>("tema_abordado")
-                        .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("character varying(100)");
 
                     b.HasKey("Id");
 
@@ -333,9 +325,6 @@ namespace RevoCastApp.Repository.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
-                    b.Property<int?>("EpisodioId")
-                        .HasColumnType("integer");
-
                     b.Property<int>("episodioId")
                         .HasColumnType("integer");
 
@@ -348,8 +337,6 @@ namespace RevoCastApp.Repository.Migrations
                         .HasColumnType("character varying(150)");
 
                     b.HasKey("Id");
-
-                    b.HasIndex("EpisodioId");
 
                     b.HasIndex("episodioId");
 
@@ -448,10 +435,6 @@ namespace RevoCastApp.Repository.Migrations
 
             modelBuilder.Entity("RevoCastApp.Domain.Entities.UsoEquipamento", b =>
                 {
-                    b.HasOne("RevoCastApp.Domain.Entities.Episodio", null)
-                        .WithMany("UsoEquipamentos")
-                        .HasForeignKey("EpisodioId");
-
                     b.HasOne("RevoCastApp.Domain.Entities.Episodio", "episodio")
                         .WithMany()
                         .HasForeignKey("episodioId")
@@ -474,8 +457,6 @@ namespace RevoCastApp.Repository.Migrations
                     b.Navigation("EquipeEpisodios");
 
                     b.Navigation("Participacoes");
-
-                    b.Navigation("UsoEquipamentos");
                 });
 #pragma warning restore 612, 618
         }

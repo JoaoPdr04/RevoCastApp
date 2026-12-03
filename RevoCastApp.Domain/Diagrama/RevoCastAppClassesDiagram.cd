@@ -3,7 +3,7 @@
   <Class Name="RevoCastApp.Domain.Entities.Episodio">
     <Position X="8" Y="2.5" Width="2" />
     <TypeIdentifier>
-      <HashCode>AAQAAABAQAAAAAACAQEAAAAAEAAAAAAAAAAAFAAAAAA=</HashCode>
+      <HashCode>AAQAAABAAAAAAAACAQEAAAAAEAAAAAAAAAAAFAAAAAA=</HashCode>
       <FileName>Entities\Episodio.cs</FileName>
     </TypeIdentifier>
   </Class>
@@ -58,10 +58,10 @@
       <Path>
         <Point X="6" Y="6.405" />
         <Point X="6.375" Y="6.405" />
-        <Point X="6.375" Y="3.841" />
-        <Point X="6.917" Y="3.841" Type="JumpStart" />
-        <Point X="7.083" Y="3.841" Type="JumpEnd" />
-        <Point X="8" Y="3.841" />
+        <Point X="6.375" Y="3.748" />
+        <Point X="6.917" Y="3.748" Type="JumpStart" />
+        <Point X="7.083" Y="3.748" Type="JumpEnd" />
+        <Point X="8" Y="3.748" />
       </Path>
     </AssociationLine>
     <AssociationLine Name="membro" Type="RevoCastApp.Domain.Entities.Membro" FixedFromPoint="true" FixedToPoint="true">
@@ -93,19 +93,19 @@
     <Position X="14.5" Y="2.5" Width="2" />
     <AssociationLine Name="episodio" Type="RevoCastApp.Domain.Entities.Episodio" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
       <Path>
-        <Point X="15.5" Y="4.117" />
+        <Point X="15.5" Y="3.732" />
         <Point X="15.5" Y="4.53" />
         <Point X="14.333" Y="4.53" Type="JumpStart" />
         <Point X="14.167" Y="4.53" Type="JumpEnd" />
         <Point X="11.083" Y="4.53" Type="JumpStart" />
         <Point X="10.917" Y="4.53" Type="JumpEnd" />
         <Point X="10.549" Y="4.53" />
-        <Point X="10.549" Y="3.289" />
-        <Point X="10" Y="3.289" />
+        <Point X="10.549" Y="3.234" />
+        <Point X="10" Y="3.234" />
       </Path>
     </AssociationLine>
     <TypeIdentifier>
-      <HashCode>AAQAAAAAAAAAAAAAAAAQAAAAACAAAAAAAAAQAAAABAA=</HashCode>
+      <HashCode>AAQAAAAAAAAAAAAAAAAQAAAAACAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Entities\ParticipacaoConvidado.cs</FileName>
     </TypeIdentifier>
     <ShowAsAssociation>
@@ -136,8 +136,8 @@
         <Point X="11.083" Y="4.81" Type="JumpStart" />
         <Point X="10.917" Y="4.81" Type="JumpEnd" />
         <Point X="10.194" Y="4.81" />
-        <Point X="10.194" Y="3.763" />
-        <Point X="10" Y="3.763" />
+        <Point X="10.194" Y="3.675" />
+        <Point X="10" Y="3.675" />
       </Path>
     </AssociationLine>
     <TypeIdentifier>

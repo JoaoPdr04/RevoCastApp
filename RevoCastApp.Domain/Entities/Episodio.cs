@@ -15,7 +15,7 @@ namespace RevoCastApp.Domain.Entities
         public string status { get; set; }
 
         public List<EquipeEpisodio> EquipeEpisodios { get; set; } = new List<EquipeEpisodio>();
-        public List<ParticipacaoConvidado> Participacoes { get; set; }
-        public List<UsoEquipamento> UsoEquipamentos { get; set; }
+        public List<ParticipacaoConvidado> Participacoes { get; set; } = new List<ParticipacaoConvidado>();
+        //public List<UsoEquipamento> UsoEquipamentos { get; set; }
     }
 }
