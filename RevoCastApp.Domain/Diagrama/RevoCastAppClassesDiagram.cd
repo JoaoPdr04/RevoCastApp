@@ -3,21 +3,19 @@
   <Class Name="RevoCastApp.Domain.Entities.Episodio">
     <Position X="8" Y="2.5" Width="2" />
     <TypeIdentifier>
-      <HashCode>AAQAAABAAAAAAAACAQEAAAAAEAAAAAAAAAAAFAAAAAA=</HashCode>
+      <HashCode>AAQAAAJAAAAAAAAGAQEAAAAAEAAAAAAAAAAAFAAAAAA=</HashCode>
       <FileName>Entities\Episodio.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="RevoCastApp.Domain.Entities.Corte">
-    <Position X="8" Y="5.5" Width="1.75" />
+    <Position X="8" Y="6.5" Width="1.75" />
     <AssociationLine Name="membro" Type="RevoCastApp.Domain.Entities.Membro" FixedFromPoint="true" FixedToPoint="true">
       <Path>
-        <Point X="8" Y="6.161" />
-        <Point X="7.625" Y="6.161" />
+        <Point X="8" Y="7.161" />
+        <Point X="7.625" Y="7.161" />
         <Point X="7.625" Y="4" />
         <Point X="7.083" Y="4" Type="JumpStart" />
         <Point X="6.917" Y="4" Type="JumpEnd" />
-        <Point X="6.458" Y="4" Type="JumpStart" />
-        <Point X="6.292" Y="4" Type="JumpEnd" />
         <Point X="4.208" Y="4" Type="JumpStart" />
         <Point X="4.042" Y="4" Type="JumpEnd" />
         <Point X="3.5" Y="4" />
@@ -50,18 +48,18 @@
     <Position X="4.5" Y="5.5" Width="1.5" />
     <AssociationLine Name="etapa" Type="RevoCastApp.Domain.Entities.EtapaProducao" FixedToPoint="true">
       <Path>
-        <Point X="4.5" Y="6.5" />
-        <Point X="3.25" Y="6.5" />
+        <Point X="4.5" Y="6.817" />
+        <Point X="3.25" Y="6.817" />
       </Path>
     </AssociationLine>
     <AssociationLine Name="episodio" Type="RevoCastApp.Domain.Entities.Episodio" FixedFromPoint="true" FixedToPoint="true">
       <Path>
         <Point X="6" Y="6.405" />
         <Point X="6.375" Y="6.405" />
-        <Point X="6.375" Y="3.748" />
-        <Point X="6.917" Y="3.748" Type="JumpStart" />
-        <Point X="7.083" Y="3.748" Type="JumpEnd" />
-        <Point X="8" Y="3.748" />
+        <Point X="6.375" Y="4.06" />
+        <Point X="6.917" Y="4.06" Type="JumpStart" />
+        <Point X="7.083" Y="4.06" Type="JumpEnd" />
+        <Point X="8" Y="4.06" />
       </Path>
     </AssociationLine>
     <AssociationLine Name="membro" Type="RevoCastApp.Domain.Entities.Membro" FixedFromPoint="true" FixedToPoint="true">
@@ -100,8 +98,8 @@
         <Point X="11.083" Y="4.53" Type="JumpStart" />
         <Point X="10.917" Y="4.53" Type="JumpEnd" />
         <Point X="10.549" Y="4.53" />
-        <Point X="10.549" Y="3.234" />
-        <Point X="10" Y="3.234" />
+        <Point X="10.549" Y="3.418" />
+        <Point X="10" Y="3.418" />
       </Path>
     </AssociationLine>
     <TypeIdentifier>
@@ -116,7 +114,7 @@
   <Class Name="RevoCastApp.Domain.Entities.EtapaProducao">
     <Position X="1.75" Y="5.5" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAGAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Entities\EtapaProducao.cs</FileName>
     </TypeIdentifier>
   </Class>
@@ -136,8 +134,8 @@
         <Point X="11.083" Y="4.81" Type="JumpStart" />
         <Point X="10.917" Y="4.81" Type="JumpEnd" />
         <Point X="10.194" Y="4.81" />
-        <Point X="10.194" Y="3.675" />
-        <Point X="10" Y="3.675" />
+        <Point X="10.194" Y="3.969" />
+        <Point X="10" Y="3.969" />
       </Path>
     </AssociationLine>
     <TypeIdentifier>

@@ -9,5 +9,10 @@ namespace RevoCastApp.Domain.Entities
     {
         public string etapa { get; set; }
         public int ordem { get; set; }
+
+        public override string ToString()
+        {
+            return $"{ordem} - {etapa}"; // ou apenas return nome;
+        }
     }
 }

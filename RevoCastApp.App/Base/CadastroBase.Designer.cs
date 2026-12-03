@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CadastroBase));
             tabControlCadastro = new ReaLTaiizor.Controls.MaterialTabControl();
             tabPageCadastro = new TabPage();
             btnSalvar = new ReaLTaiizor.Controls.MaterialButton();
@@ -37,6 +39,7 @@
             btnEditar = new ReaLTaiizor.Controls.MaterialButton();
             btnNovo = new ReaLTaiizor.Controls.MaterialButton();
             dataGridViewConsulta = new DataGridView();
+            imageListMenu = new ImageList(components);
             tabControlCadastro.SuspendLayout();
             tabPageCadastro.SuspendLayout();
             tabPageConsulta.SuspendLayout();
@@ -49,6 +52,7 @@
             tabControlCadastro.Controls.Add(tabPageCadastro);
             tabControlCadastro.Controls.Add(tabPageConsulta);
             tabControlCadastro.Depth = 0;
+            tabControlCadastro.ImageList = imageListMenu;
             tabControlCadastro.Location = new Point(6, 67);
             tabControlCadastro.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             tabControlCadastro.Multiline = true;
@@ -62,6 +66,7 @@
             // 
             tabPageCadastro.Controls.Add(btnSalvar);
             tabPageCadastro.Controls.Add(btnCancelar);
+            tabPageCadastro.ImageKey = "icon.png";
             tabPageCadastro.Location = new Point(4, 24);
             tabPageCadastro.Name = "tabPageCadastro";
             tabPageCadastro.Padding = new Padding(3);
@@ -121,6 +126,7 @@
             tabPageConsulta.Controls.Add(btnEditar);
             tabPageConsulta.Controls.Add(btnNovo);
             tabPageConsulta.Controls.Add(dataGridViewConsulta);
+            tabPageConsulta.ImageKey = "lupa.png";
             tabPageConsulta.Location = new Point(4, 24);
             tabPageConsulta.Name = "tabPageConsulta";
             tabPageConsulta.Padding = new Padding(3);
@@ -208,6 +214,14 @@
             dataGridViewConsulta.TabIndex = 0;
             dataGridViewConsulta.CellDoubleClick += dataGridViewConsulta_CellDoubleClick;
             // 
+            // imageListMenu
+            // 
+            imageListMenu.ColorDepth = ColorDepth.Depth32Bit;
+            imageListMenu.ImageStream = (ImageListStreamer)resources.GetObject("imageListMenu.ImageStream");
+            imageListMenu.TransparentColor = Color.Transparent;
+            imageListMenu.Images.SetKeyName(0, "icon.png");
+            imageListMenu.Images.SetKeyName(1, "lupa.png");
+            // 
             // CadastroBase
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -238,5 +252,6 @@
         protected DataGridView dataGridViewConsulta;
         protected ReaLTaiizor.Controls.MaterialButton btnSalvar;
         protected ReaLTaiizor.Controls.MaterialButton btnCancelar;
+        private ImageList imageListMenu;
     }
 }

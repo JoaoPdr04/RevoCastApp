@@ -247,20 +247,17 @@ namespace RevoCastApp.App.Cadastros
 
         protected override void CarregaGrid()
         {
-            var listaBanco = _episodioService.Get(new[] { "EquipeEpisodios.membro", "Participacoes.convidado" }).ToList();
+            var listaBanco = _episodioService.Get(new[] { "EquipeEpisodios.membro", "Participacoes.convidado" }).OrderBy(ep => ep.numero_ep).ToList();
             episodios = _mapper.Map<List<EpisodioViewModel>>(listaBanco);
 
             dataGridViewConsulta.DataSource = episodios;
 
-            // 1. Permite quebra de linha nas células e ajusta a altura da linha automaticamente
             dataGridViewConsulta.DefaultCellStyle.WrapMode = DataGridViewTriState.True;
             dataGridViewConsulta.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
-
-            // 2. Melhora os títulos e distribui o espaço de forma inteligente (sem cortar Equipe/Convidados)
             dataGridViewConsulta.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
             if (dataGridViewConsulta.Columns["Id"] != null)
-                dataGridViewConsulta.Columns["Id"].Visible = false; // Esconde o Id interno para sobrar mais espaço
+                dataGridViewConsulta.Columns["Id"].Visible = false;
 
             if (dataGridViewConsulta.Columns["numero_ep"] != null)
             {
@@ -299,10 +296,10 @@ namespace RevoCastApp.App.Cadastros
             }
 
             if (dataGridViewConsulta.Columns["Equipe"] != null)
-                dataGridViewConsulta.Columns["Equipe"].FillWeight = 150; // Bem largo para caber nome + função
+                dataGridViewConsulta.Columns["Equipe"].FillWeight = 150;
 
             if (dataGridViewConsulta.Columns["Convidados"] != null)
-                dataGridViewConsulta.Columns["Convidados"].FillWeight = 140; // Bem largo para caber nome + status
+                dataGridViewConsulta.Columns["Convidados"].FillWeight = 140;
 
             dataGridViewConsulta.ClearSelection();
         }

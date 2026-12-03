@@ -17,5 +17,12 @@ namespace RevoCastApp.Domain.Entities
         public List<EquipeEpisodio> EquipeEpisodios { get; set; } = new List<EquipeEpisodio>();
         public List<ParticipacaoConvidado> Participacoes { get; set; } = new List<ParticipacaoConvidado>();
         //public List<UsoEquipamento> UsoEquipamentos { get; set; }
+        public override string ToString()
+        {
+            return $"Ep. {numero_ep} - {titulo}";
+        }
+
+        public string DescricaoCombo => $"Ep. {numero_ep} - {titulo}";
+
     }
 }

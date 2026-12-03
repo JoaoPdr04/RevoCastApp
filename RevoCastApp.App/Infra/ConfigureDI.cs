@@ -81,7 +81,7 @@ namespace RevoCastApp.Infra
                     .ForMember(dest => dest.EpisodioId, opt => opt.MapFrom(src => src.episodio.Id))
                     .ForMember(dest => dest.Episodio, opt => opt.MapFrom(src => $"Ep. {src.episodio.numero_ep} - {src.episodio.titulo}"))
                     .ForMember(dest => dest.EtapaId, opt => opt.MapFrom(src => src.etapa.Id))
-                    .ForMember(dest => dest.Etapa, opt => opt.MapFrom(src => src.etapa))
+                    .ForMember(dest => dest.Etapa, opt => opt.MapFrom(src => src.etapa)) 
                     .ForMember(dest => dest.MembroId, opt => opt.MapFrom(src => src.membro.Id))
                     .ForMember(dest => dest.Membro, opt => opt.MapFrom(src => src.membro.nome));
 

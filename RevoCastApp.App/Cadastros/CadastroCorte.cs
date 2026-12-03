@@ -31,15 +31,11 @@ namespace RevoCastApp.App.Cadastros
 
         private void CarregaCombos()
         {
-            var episodios = _episodioService.Get().ToList();
-            cmbEpisodio.DataSource = episodios;
+            cmbEpisodio.DataSource = _episodioService.Get()
+                .OrderBy(ep => ep.numero_ep)
+                .ToList();
             cmbEpisodio.ValueMember = "Id";
-            cmbEpisodio.FormattingEnabled = true;
-            cmbEpisodio.Format += (s, e) =>
-            {
-                if (e.ListItem is Episodio ep)
-                    e.Value = $"Ep. {ep.numero_ep} - {ep.titulo}";
-            };
+            cmbEpisodio.DisplayMember = "DescricaoCombo";
             cmbEpisodio.SelectedIndex = -1;
 
             var membros = _membroService.Get().ToList();

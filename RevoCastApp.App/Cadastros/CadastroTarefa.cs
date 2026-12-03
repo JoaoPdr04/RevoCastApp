@@ -34,22 +34,19 @@ namespace RevoCastApp.App.Cadastros
 
         private void CarregaCombos()
         {
-            cmbEpisodio.DataSource = _episodioService.Get().ToList();
+            cmbEpisodio.DataSource = _episodioService.Get()
+                .OrderBy(ep => ep.numero_ep)
+                .ToList();
             cmbEpisodio.ValueMember = "Id";
-            cmbEpisodio.FormattingEnabled = true;
-            cmbEpisodio.Format += (s, e) =>
-            {
-                if (e.ListItem is Episodio ep)
-                    e.Value = $"Ep. {ep.numero_ep} - {ep.titulo}";
-            };
+            cmbEpisodio.DisplayMember = "DescricaoCombo";
             cmbEpisodio.SelectedIndex = -1;
 
-            cmbEtapa.DataSource = _etapaService.Get().ToList();
-            cmbEtapa.DisplayMember = "nome";
+            cmbEtapa.DataSource = _etapaService.Get().OrderBy(e => e.ordem).ToList();
+            cmbEtapa.DisplayMember = "etapa";
             cmbEtapa.ValueMember = "Id";
             cmbEtapa.SelectedIndex = -1;
 
-            cmbMembro.DataSource = _membroService.Get().ToList();
+            cmbMembro.DataSource = _membroService.Get().OrderBy(m => m.nome).ToList();
             cmbMembro.DisplayMember = "nome";
             cmbMembro.ValueMember = "Id";
             cmbMembro.SelectedIndex = -1;
@@ -163,7 +160,6 @@ namespace RevoCastApp.App.Cadastros
                 dataGridViewConsulta.Columns["EtapaId"].Visible = false;
             if (dataGridViewConsulta.Columns["MembroId"] != null)
                 dataGridViewConsulta.Columns["MembroId"].Visible = false;
-
             if (dataGridViewConsulta.Columns["descricao"] != null)
                 dataGridViewConsulta.Columns["descricao"].HeaderText = "Tarefa";
             if (dataGridViewConsulta.Columns["Episodio"] != null)

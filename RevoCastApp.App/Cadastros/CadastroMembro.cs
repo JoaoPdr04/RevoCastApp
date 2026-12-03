@@ -73,7 +73,7 @@ namespace RevoCastApp.App.Cadastros
 
         protected override void CarregaGrid()
         {
-            var listaBanco = _membroService.Get().ToList();
+            var listaBanco = _membroService.Get().OrderBy(m => m.nome).ToList();
             membros = _mapper.Map<List<MembroViewModel>>(listaBanco);
             dataGridViewConsulta.DataSource = membros;
             dataGridViewConsulta.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
